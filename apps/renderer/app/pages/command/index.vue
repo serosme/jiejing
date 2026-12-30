@@ -75,8 +75,7 @@ const applicationItems = computed<CommandPaletteItem[]>(() =>
     onSelect: () => {
       void window.electronAPI.openApplication(application.name)
     },
-  })),
-)
+  })))
 
 const folderItems = computed<CommandPaletteItem[]>(() =>
   folders.value.map(folder => ({
@@ -85,8 +84,7 @@ const folderItems = computed<CommandPaletteItem[]>(() =>
     onSelect: () => {
       void window.electronAPI.openFolder(folder.label)
     },
-  })),
-)
+  })))
 
 const groups = computed<CommandPaletteGroup[]>(() => [
   {
